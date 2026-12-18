@@ -6,7 +6,7 @@ A Java Swing Snake game built around the **Dratini → Dragonair → Dragonite**
 
 ## Preview
 
-![Gameplay preview — Dratini evolving into Dragonair at 10 berries](preview.webp)
+https://github.com/user-attachments/assets/27c076ad-f776-405a-a444-e99e9c833bd3
 
 ## Why this is an evolution game, not ordinary Snake
 
@@ -48,8 +48,7 @@ snake/
 ├── pokemon_dratini_evolution_line-321312501.jpg   # Evolution-line reference used above
 ├── Gemini_Generated_Image.png     # Source sprite sheet: Dratini
 ├── Gemini_Generated_Image (1).png # Source sprite sheet: Dragonair
-├── preview.webp                   # Animated preview used in this README
-├── preview.mp4                    # Full-quality gameplay recording
+├── preview.mp4                    # Full gameplay recording (IDE, Run click, Dratini → Dragonair → Dragonite) shown in the Preview player above
 ├── best-score.txt                 # Persisted best score
 ├── snake.iml                      # IntelliJ module configuration
 └── README.md
