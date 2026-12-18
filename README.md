@@ -8,20 +8,7 @@ A Java Swing Snake game built around the **Dratini → Dragonair → Dragonite**
 
 https://github.com/user-attachments/assets/27c076ad-f776-405a-a444-e99e9c833bd3
 
-## Why this is an evolution game, not ordinary Snake
 
-The progression mirrors Dratini's evolution line above, stage for stage:
-
-| Berries eaten | Stage | In the game |
-| --- | --- | --- |
-| 0–9 | **Dratini** #147 | Starting form, drawn from the 18 sprites in `src/assets/dratini/` |
-| 10 | **Dragonair** #148 | The whole sprite set swaps to `src/assets/dragonair/` (18 sprites) instantly, mid-run — darker blue, wing ears, horn, and orb-tipped tail |
-| 25 | **Dragonite** #149 | Win condition: the game ends with *"You became Dragonite!"* and the full Dragonite artwork (`src/assets/dragonite.png`) |
-
-- **Berries are experience.** Each berry grows the body by one segment and increments the score — the same growth that pushes Dratini toward evolution, rather than endless survival scoring.
-- **Evolution is a gameplay event, not a colour change.** `EVOLVE_AT = 10` and `WIN_AT = 25` (`src/gamePanel.java:25`) gate two different sprite sets, selected per segment every tick (`src/gamePanel.java:169`). Head (direction + open/closed mouth for 3 ticks after eating), straight, corner, and tail pieces are all chosen from the current stage's set — Dratini gains Dragonair's wings, horn, and tail orb at exactly 10 berries.
-- **Dragonite ends the game on purpose.** Dragonite is bipedal with arms and wings, so it cannot be drawn as a segmented snake-body — reaching it is the victory screen, not a third sprite set (see `src/gamePanel.java:304`).
-- The `Gemini_Generated_Image*.png` files at the root are the original Dratini/Dragonair sprite sheets the `src/assets/` pieces were cut from; they are not loaded at runtime.
 
 ## Manual
 
