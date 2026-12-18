@@ -6,7 +6,6 @@ A Java Swing Snake game built around the **Dratini → Dragonair → Dragonite**
 
 ## Preview
 
-<!-- TODO: swap to a GitHub user-attachments URL for a real <video> player if preview.webp animation ever stops rendering -->
 ![Gameplay preview — Dratini evolving into Dragonair at 10 berries](preview.webp)
 
 ## Why this is an evolution game, not ordinary Snake
